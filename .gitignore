@@ -1,0 +1,37 @@
+datanode1_data/
+datanode2_data/
+datanode3_data/
+namenode_data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (if local)
+volumes/
+
+# Logs
+*.log
+logs/
+
+# Output files
+data/output/
+

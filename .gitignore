@@ -3,6 +3,11 @@ datanode2_data/
 datanode3_data/
 namenode_data/
 
+# Environment variables
+.env
+.env.local
+.env.*.local
+
 # Jupyter checkpoints
 .ipynb_checkpoints/
 */.ipynb_checkpoints/

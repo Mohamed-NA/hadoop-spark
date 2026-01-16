@@ -11,8 +11,14 @@ Exit codes:
 """
 
 import logging
+import os
 import sys
 from typing import Optional, Any
+
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Configure logging
 logging.basicConfig(
@@ -164,7 +170,11 @@ class MongoDBConnectionTester:
 
 def main() -> int:
     """Main entry point."""
-    uri = "mongodb+srv://inst:123@cluster0.noagfhj.mongodb.net/"
+    uri = os.getenv('MONGODB_URI')
+    
+    if not uri:
+        logger.error("ERROR: MONGODB_URI environment variable not set in .env file")
+        return 1
     
     logger.info("=" * 80)
     logger.info("TESTING MONGODB CONNECTION")
